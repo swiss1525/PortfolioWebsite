@@ -8,6 +8,7 @@
     <meta name="description"
         content="Selected work by Dario Amato, a Montréal computer science student with a background in graphic design and digital printing.">
     <link rel="icon" href="mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap-grid.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -15,33 +16,40 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="wrap top"><a href="#main" class="name" aria-label="Dario Amato, home"><img src="mark.svg" alt=""
                 width="34" height="34"> Dario Amato</a>
-        <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a></nav>
+        <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a></nav>
     </header>
     <main id="main">
         <section class="wrap hero" aria-labelledby="intro">
-            <div class="hero-copy">
-                <p class="label">Portfolio · Montréal, QC</p>
-                <h1 id="intro">Software with<br>a designer’s <em>eye.</em></h1>
-                <p class="lead">I’m Dario, a computer science student with a background in graphic design and digital
-                    printing. I’m drawn to everyday problems that could use a better tool.</p><a class="button"
-                    href="#work">Explore selected work</a>
+            <div class="row g-4 gx-lg-5 align-items-center">
+                <div class="hero-copy col-12 col-lg-7">
+                    <p class="label">Portfolio · Montréal, QC</p>
+                    <h1 id="intro">Software with<br>a designer’s <em>eye.</em></h1>
+                    <p class="lead">I’m Dario, a computer science student with a background in graphic design and
+                        digital
+                        printing. I’m drawn to everyday problems that could use a better tool.</p><a class="button"
+                        href="#work">Explore selected work</a>
+                </div>
+                <div class="col-12 col-lg-5">
+                    <figure class="hero-art"><svg viewBox="0 0 480 440" aria-hidden="true">
+                            <defs>
+                                <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                                    <path d="M24 0H0v24" fill="none" stroke="#437C90" stroke-opacity=".22" />
+                                </pattern>
+                            </defs>
+                            <path fill="url(#grid)" d="M0 0h480v440H0z" />
+                            <path d="M55 52v29m-14-15h29m354 293v29m-15-15h29" fill="none" stroke="#EFF1ED"
+                                stroke-width="2" />
+                            <path d="M238 80c82 0 146 62 146 140s-64 140-146 140H99V80z" fill="#EFF1ED" />
+                            <circle cx="241" cy="220" r="89" fill="#0D1B1E" />
+                            <circle cx="241" cy="220" r="59" fill="#437C90" />
+                            <path d="M241 109v222M130 220h222" stroke="#EFF1ED" stroke-opacity=".64"
+                                stroke-dasharray="4 5" />
+                            <circle cx="241" cy="220" r="9" fill="#EFF1ED" />
+                        </svg>
+                        <figcaption>Registration marks, a nod to print production.</figcaption>
+                    </figure>
+                </div>
             </div>
-            <figure class="hero-art"><svg viewBox="0 0 480 440" aria-hidden="true">
-                    <defs>
-                        <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                            <path d="M24 0H0v24" fill="none" stroke="#437C90" stroke-opacity=".22" />
-                        </pattern>
-                    </defs>
-                    <path fill="url(#grid)" d="M0 0h480v440H0z" />
-                    <path d="M55 52v29m-14-15h29m354 293v29m-15-15h29" fill="none" stroke="#EFF1ED" stroke-width="2" />
-                    <path d="M238 80c82 0 146 62 146 140s-64 140-146 140H99V80z" fill="#EFF1ED" />
-                    <circle cx="241" cy="220" r="89" fill="#0D1B1E" />
-                    <circle cx="241" cy="220" r="59" fill="#437C90" />
-                    <path d="M241 109v222M130 220h222" stroke="#EFF1ED" stroke-opacity=".64" stroke-dasharray="4 5" />
-                    <circle cx="241" cy="220" r="9" fill="#EFF1ED" />
-                </svg>
-                <figcaption>Registration marks, a nod to print production.</figcaption>
-            </figure>
         </section>
         <section class="wrap work" id="work" aria-labelledby="work-heading">
             <header class="section-heading">
@@ -49,88 +57,118 @@
                 <h2 id="work-heading">Selected work<span>.</span></h2>
             </header>
             <article class="featured">
-                <div class="art art-day" aria-hidden="true">
-                    <div class="planner">
-                        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <div class="row g-0">
+                    <div class="art art-day col-12 col-md-7" aria-hidden="true">
+                        <div class="planner">
+                            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                        <div class="sidebar"><i></i><i></i><i></i></div>
                     </div>
-                    <div class="sidebar"><i></i><i></i><i></i></div>
-                </div>
-                <div class="project-copy">
-                    <p class="label">Web app · Prototype</p>
-                    <h3>Dayplan</h3>
-                    <p>A weekly planner with labels and an All Tasks view. See what’s due today without losing sight of
-                        tasks in other weeks.</p>
-                    <details>
-                        <summary>Project notes</summary>
-                        <p>The week and sidebar use the same task list, so an edit in either view shows up in both.
-                            Tasks are stored in the browser; there’s no account or cross-device sync. Built together
-                            with Jarvis as a prototype to review and extend.</p>
-                    </details>
-                    <p class="tags">HTML / CSS / JavaScript</p>
+                    <div class="project-copy col-12 col-md-5">
+                        <p class="label">Web app · Prototype</p>
+                        <h3>Dayplan</h3>
+                        <p>A weekly planner with labels and an All Tasks view. See what’s due today without losing sight
+                            of
+                            tasks in other weeks.</p>
+                        <details>
+                            <summary>Project notes</summary>
+                            <p>The week and sidebar use the same task list, so an edit in either view shows up in both.
+                                Tasks are stored in the browser; there’s no account or cross-device sync. Built together
+                                with Jarvis as a prototype to review and extend.</p>
+                        </details>
+                        <p class="tags">HTML / CSS / JavaScript</p>
+                    </div>
                 </div>
             </article>
-            <div class="project-grid">
-                <article class="project">
-                    <div class="art art-bot" aria-hidden="true">
-                        <div class="terminal"><span>Dot Jarvis</span><strong>/ping</strong><small>Gateway
-                                latency</small></div>
-                    </div>
-                    <div class="project-copy">
-                        <p class="label">Discord bot · Local starter</p>
-                        <h3>Dot Jarvis</h3>
-                        <p>A C# Discord bot starter with <code>/ping</code> and <code>/help</code>, built to learn how
-                            slash commands fit together.</p>
-                        <details>
-                            <summary>Project notes</summary>
-                            <p>The starter registers commands in a test server, then routes incoming interactions to
-                                command modules. It runs locally and keeps the bot token out of source code.</p>
-                        </details>
-                        <p class="tags">C# / .NET / Discord.Net</p>
-                    </div>
-                </article>
-                <article class="project">
-                    <div class="art art-room" aria-hidden="true">
-                        <div class="blueprint"><span></span><span></span><span></span><span></span><b>Confirmed</b>
+            <div class="row g-4 project-grid">
+                <div class="col-12 col-md-6">
+                    <article class="project h-100">
+                        <div class="art art-bot" aria-hidden="true">
+                            <div class="terminal"><span>Dot Jarvis</span><strong>/ping</strong><small>Gateway
+                                    latency</small></div>
                         </div>
-                    </div>
-                    <div class="project-copy">
-                        <p class="label">Case study · In discovery</p>
-                        <h3>Study Room Booking</h3>
-                        <p>What should happen between asking for a study room and knowing it’s yours? This project
-                            starts with a booking that never materialized.</p>
-                        <details>
-                            <summary>Project notes</summary>
-                            <p>I’m documenting the front-desk workflow and exploring how students could get a clear
-                                booking result and look it up later. The visual above is a concept, not a live college
-                                system.</p>
-                        </details>
-                        <p class="tags">Requirements / UX / Workflow design</p>
-                    </div>
-                </article>
+                        <div class="project-copy">
+                            <p class="label">Discord bot · Local starter</p>
+                            <h3>Dot Jarvis</h3>
+                            <p>A C# Discord bot starter with <code>/ping</code> and <code>/help</code>, built to learn
+                                how
+                                slash commands fit together.</p>
+                            <details>
+                                <summary>Project notes</summary>
+                                <p>The starter registers commands in a test server, then routes incoming interactions to
+                                    command modules. It runs locally and keeps the bot token out of source code.</p>
+                            </details>
+                            <p class="tags">C# / .NET / Discord.Net</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6">
+                    <article class="project h-100">
+                        <div class="art art-room" aria-hidden="true">
+                            <div class="blueprint"><span></span><span></span><span></span><span></span><b>Confirmed</b>
+                            </div>
+                        </div>
+                        <div class="project-copy">
+                            <p class="label">Case study · In discovery</p>
+                            <h3>Study Room Booking</h3>
+                            <p>What should happen between asking for a study room and knowing it’s yours? This project
+                                starts with a booking that never materialized.</p>
+                            <details>
+                                <summary>Project notes</summary>
+                                <p>I’m documenting the front-desk workflow and exploring how students could get a clear
+                                    booking result and look it up later. The visual above is a concept, not a live
+                                    college
+                                    system.</p>
+                            </details>
+                            <p class="tags">Requirements / UX / Workflow design</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
         <section class="about" id="about" aria-labelledby="about-heading">
             <div class="wrap about-inner">
-                <div>
-                    <p class="label">About me</p>
-                    <h2 id="about-heading">From print<br>to programming<span>.</span></h2>
-                </div>
-                <div>
-                    <p>Graphic design and digital printing taught me to pay attention to what happens between a design
-                        on screen and the thing someone actually uses. I bring that same attention to software: how the
-                        interface reads, where the data goes, and what happens when something doesn’t go as planned.</p>
-                    <p>Right now I’m studying computer science in Montréal and working with C#, Python, SQL, and the
-                        web.</p>
+                <div class="row g-3 gx-lg-5">
+                    <div class="col-12 col-md-6">
+                        <p class="label">About me</p>
+                        <h2 id="about-heading">From print<br>to programming<span>.</span></h2>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <p>Graphic design and digital printing taught me to pay attention to what happens between a
+                            design
+                            on screen and the thing someone actually uses. I bring that same attention to software: how
+                            the
+                            interface reads, where the data goes, and what happens when something doesn’t go as planned.
+                        </p>
+                        <p>Right now I’m studying computer science in Montréal and working with C#, Python, SQL, and the
+                            web.</p>
+                    </div>
                 </div>
             </div>
         </section>
         <section class="skills" id="skills" aria-labelledby="skills-heading">
-            <div class="wrap" style="padding: 40px 0px;">
-                <p class="label">Skills</p>
-                <h2 id="skills-heading">
-                    Turning passion <br>
-                    into skills<span>.</span>
-                </h2>
+            <div class="wrap skills-inner">
+                <div class="row g-3 gx-lg-5">
+                    <div class="col-12 col-md-6">
+                        <p class="label" style="color: #0D1B1E;">Skills</p>
+                        <h2 id="skills-heading">
+                            Turning passion <br>
+                            into skills<span>.</span>
+                        </h2>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <p>Combining technical knowledge with creative problem-solving to build efficient, reliable, and
+                            maintainable solutions. Continuously expanding my skills in programming, database
+                            management,
+                            and software engineering through hands-on projects and exploration.</p>
+                    </div>
+
+                    <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+                        <div class="col">Programming</div>
+                        <div class="col">Databases</div>
+                        <div class="col">Software Engineering</div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>

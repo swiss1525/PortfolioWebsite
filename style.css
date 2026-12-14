@@ -95,10 +95,6 @@ summary:focus-visible {
 }
 
 .hero {
-    display: grid;
-    grid-template-columns: 1.22fr 1fr;
-    gap: 3rem;
-    align-items: center;
     padding-block: 4.75rem 5rem
 }
 
@@ -191,10 +187,6 @@ h2 span {
     background: var(--paper)
 }
 
-.featured {
-    display: grid;
-    grid-template-columns: 1.28fr 1fr
-}
 
 .project-copy {
     padding: clamp(1.4rem, 3.4vw, 3rem)
@@ -230,10 +222,8 @@ summary {
 }
 
 .project-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
-    margin-top: 1.25rem
+    /* Bootstrap already supplies the vertical gutter. */
+    margin-top: 0
 }
 
 .art {
@@ -352,15 +342,16 @@ summary {
 }
 
 .about-inner {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
     padding-block: 4rem
 }
 
 .about-inner p:not(.label) {
     color: var(--paper);
     font-size: 1.075rem
+}
+
+.skills-inner {
+    padding-block: 2.5rem
 }
 
 .footer {
@@ -376,10 +367,6 @@ summary {
         width: calc(100% - 3rem)
     }
 
-    .hero {
-        gap: 1.5rem
-    }
-
     .hero h1 {
         font-size: clamp(3rem, 7.4vw, 4.6rem)
     }
@@ -388,13 +375,6 @@ summary {
 @media(max-width:640px) {
     .wrap {
         width: calc(100% - 2.25rem)
-    }
-
-    .hero,
-    .featured,
-    .project-grid,
-    .about-inner {
-        grid-template-columns: 1fr
     }
 
     .top {
@@ -406,8 +386,7 @@ summary {
     }
 
     .hero {
-        padding-block: 3rem;
-        gap: 2rem
+        padding-block: 3rem
     }
 
     .hero h1 {
@@ -423,8 +402,7 @@ summary {
     }
 
     .about-inner {
-        padding-block: 2.8rem;
-        gap: 1rem
+        padding-block: 2.8rem
     }
 
     .art {
