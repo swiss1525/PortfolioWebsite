@@ -25,61 +25,40 @@
       </nav>
     </header>
     <main id="main">
-      <section class="wrap hero" aria-labelledby="intro">
-        <div class="row g-4 gx-lg-5 align-items-center">
-          <div class="hero-copy col-12 col-lg-7">
-            <p class="label">Portfolio · Montréal, QC</p>
-            <h1 id="intro">Software with a designer’s <em>eye.</em></h1>
-            <p class="lead">
-              I’m Dario, a computer science student with a background in graphic
-              design and digital printing. I’m drawn to everyday problems that
-              could use a better tool.
-            </p>
-            <a class="button" href="#work">Explore selected work</a>
-          </div>
-          <div class="col-12 col-lg-5">
-            <figure class="hero-art">
-              <svg viewBox="0 0 480 440" aria-hidden="true">
-                <defs>
-                  <pattern
-                    id="grid"
-                    width="24"
-                    height="24"
-                    patternUnits="userSpaceOnUse"
-                  >
-                    <path
-                      d="M24 0H0v24"
-                      fill="none"
-                      stroke="#437C90"
-                      stroke-opacity=".22"
-                    />
-                  </pattern>
-                </defs>
-                <path fill="url(#grid)" d="M0 0h480v440H0z" />
-                <path
-                  d="M55 52v29m-14-15h29m354 293v29m-15-15h29"
-                  fill="none"
-                  stroke="#EFF1ED"
-                  stroke-width="2"
+      <section class="hero" aria-labelledby="intro">
+        <div class="wrap">
+          <div class="row g-4 gx-lg-5 align-items-center">
+            <div class="hero-copy col-12 col-lg-7">
+              <p class="label">Portfolio · Montréal, QC</p>
+              <h1 id="intro">Turning ideas into solutions<span>.</span></h1>
+              <p class="lead">
+                I’m Dario, a computer science student with a background in graphic
+                design and digital printing. I’m drawn to everyday problems that
+                could use a better tool.
+              </p>
+              <a class="button" href="#work">Explore my work</a>
+            </div>
+            <div class="col-12 col-lg-5">
+              <!-- To change the featured project, update its image, alt text, title and link here. -->
+              <article class="hero-project" aria-labelledby="hero-project-title">
+                <p class="label">Featured project</p>
+                <img
+                  class="hero-project-image"
+                  src="dot-jarvis-preview.svg"
+                  width="560"
+                  height="350"
+                  alt="Illustrated terminal showing Dot Jarvis starting and connecting to Discord."
                 />
-                <path
-                  d="M238 80c82 0 146 62 146 140s-64 140-146 140H99V80z"
-                  fill="#EFF1ED"
-                />
-                <circle cx="241" cy="220" r="89" fill="#0D1B1E" />
-                <circle cx="241" cy="220" r="59" fill="#437C90" />
-                <path
-                  d="M241 109v222M130 220h222"
-                  stroke="#EFF1ED"
-                  stroke-opacity=".64"
-                  stroke-dasharray="4 5"
-                />
-                <circle cx="241" cy="220" r="9" fill="#EFF1ED" />
-              </svg>
-              <figcaption>
-                Registration marks, a nod to print production.
-              </figcaption>
-            </figure>
+                <h2 id="hero-project-title">Dot Jarvis</h2>
+                <!-- The Work section is the fallback if the browser cannot jump to matching text. -->
+                <a
+                  class="hero-project-link"
+                  href="#work:~:text=A%20C%23%20Discord%20bot%20starter"
+                  aria-describedby="hero-project-title"
+                  >View Project <span aria-hidden="true">→</span></a
+                >
+              </article>
+            </div>
           </div>
         </div>
       </section>

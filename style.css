@@ -119,10 +119,6 @@ summary:focus-visible {
   font: 400 0.875rem/1.5 var(--body-font);
 }
 
-.hero {
-  padding-block: 4.75rem 5rem;
-}
-
 .label {
   text-transform: uppercase;
   letter-spacing: 0.075em;
@@ -173,22 +169,89 @@ h1 em {
   box-shadow: inset 0 -4px var(--accent);
 }
 
-.hero-art {
-  margin: 0;
+/* Hero only: Bootstrap handles the columns; these rules style the feature. */
+.hero {
+  --hero-accent: color-mix(in srgb, var(--accent) 55%, var(--paper));
+  --hero-muted: color-mix(in srgb, var(--paper) 82%, var(--ink));
+  padding-block: clamp(2.75rem, 7vw, 6rem);
   background: var(--ink);
   color: var(--paper);
-  border: 1px solid var(--ink);
 }
 
-.hero-art svg {
+.hero .label {
+  color: var(--hero-accent);
+}
+
+.hero h1 {
+  max-inline-size: 11.5ch;
+  font-size: clamp(2.5rem, 5.9vw, 6rem);
+  line-height: 1.02;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.hero h1 span {
+  color: var(--hero-accent);
+}
+
+.hero .lead {
+  max-inline-size: 45ch;
+  color: var(--hero-muted);
+}
+
+.hero .button {
+  border-radius: 0.3rem;
+  background: var(--hero-accent);
+  color: var(--ink);
+}
+
+.hero .button:hover {
+  background: var(--paper);
+}
+
+.hero a:focus-visible {
+  outline-color: var(--paper);
+  outline-offset: 4px;
+}
+
+.hero-project {
+  max-inline-size: 34rem;
+  min-width: 0;
+}
+
+.hero-project-image {
   display: block;
   width: 100%;
+  height: auto;
+  border: 1px solid var(--accent);
+  border-radius: 0.75rem;
 }
 
-.hero-art figcaption {
-  border-top: 1px solid var(--accent);
-  padding: 0.7rem 1rem;
-  font: 0.875rem/1.4 var(--mono);
+.hero-project h2 {
+  margin-top: 0.85rem;
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+
+.hero-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: var(--hero-accent);
+  font-weight: 600;
+}
+
+.hero-project-link:hover {
+  color: var(--paper);
+}
+
+@media (max-width: 991.98px) {
+  .hero .hero-project {
+    margin-top: 0.5rem;
+  }
 }
 
 .work {
@@ -416,10 +479,6 @@ summary {
   .wrap {
     width: calc(100% - 3rem);
   }
-
-  .hero h1 {
-    font-size: clamp(3rem, 7.4vw, 4.6rem);
-  }
 }
 
 @media (max-width: 640px) {
@@ -433,18 +492,6 @@ summary {
 
   .top nav {
     gap: 1rem;
-  }
-
-  .hero {
-    padding-block: 3rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.6rem, 11vw, 4.2rem);
-  }
-
-  .hero-art svg {
-    max-height: 310px;
   }
 
   .work {
